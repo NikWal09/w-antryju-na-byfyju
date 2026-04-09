@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W Antryju Na Byfyju – Kawiarnia w Tychach</title>
+    <meta name="description" content="Przytulna kawiarnia w Tychach. Kawa speciality, domowe ciasta i śląska gościnność. Poczuj się jak w domu!">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar" id="navbar">
+    <div class="container">
+        <a href="#" class="nav-logo">W Antryju <span>Na Byfyju</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#onas">O nas</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+    <div class="container">
+        <div class="hero-inner">
+            <div class="hero-content fade-up">
+                <div class="hero-badge">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                    Kawiarnia w Tychach
+                </div>
+                <h1>Poczuj si&#281; jak <em>w&nbsp;domu</em></h1>
+                <p class="hero-desc">
+                    Zapraszamy do naszego przytulnego k&#261;ta, gdzie aromat &#347;wie&#380;o palonej kawy miesza si&#281; z zapachem domowych ciast, a &#347;l&#261;ska go&#347;cinno&#347;&#263; czuje si&#281; w ka&#380;dym detalu.
+                </p>
+                <div class="hero-btns">
+                    <a href="#menu" class="btn btn-primary">
+                        Sprawdź nasze menu
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </a>
+                    <a href="#kontakt" class="btn btn-outline">Zajrzyj do nas</a>
+                </div>
+            </div>
+            <div class="hero-visual fade-up">
+                <div class="hero-img-wrapper">
+                    <div class="hero-placeholder">
+                        <!-- SVG illustration of a coffee scene -->
+                        <svg class="hero-illustration" viewBox="0 0 420 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="420" height="520" fill="#E8DFD0"/>
+                            <!-- Wooden shelf / byfyj -->
+                            <rect x="40" y="300" width="340" height="12" rx="3" fill="#A67C52"/>
+                            <rect x="50" y="200" width="320" height="12" rx="3" fill="#A67C52"/>
+                            <rect x="40" y="312" width="12" height="160" rx="2" fill="#8B6340"/>
+                            <rect x="368" y="312" width="12" height="160" rx="2" fill="#8B6340"/>
+                            <!-- Coffee cup -->
+                            <ellipse cx="210" cy="270" rx="46" ry="14" fill="#D4A574"/>
+                            <path d="M164 270v40c0 18 20.6 32 46 32s46-14 46-32v-40" fill="#FFFFFF" stroke="#D4A574" stroke-width="2"/>
+                            <ellipse cx="210" cy="270" rx="46" ry="14" fill="#6B4226"/>
+                            <ellipse cx="210" cy="268" rx="38" ry="10" fill="#8B5E3C"/>
+                            <!-- Steam -->
+                            <path d="M195 252c0-10 8-14 4-24" stroke="#C9A87C" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+                            <path d="M210 248c0-12 8-16 4-28" stroke="#C9A87C" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+                            <path d="M225 252c0-10 8-14 4-24" stroke="#C9A87C" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+                            <!-- Cup handle -->
+                            <path d="M256 280c12 0 22 6 22 16s-10 16-22 16" stroke="#D4A574" stroke-width="3" fill="none"/>
+                            <!-- Plate of cake on shelf -->
+                            <ellipse cx="120" cy="196" rx="36" ry="8" fill="#E0D0BD"/>
+                            <path d="M92 190c0 0 10-40 28-40s28 40 28 40" fill="#D4A574"/>
+                            <path d="M100 190c0 0 8-30 20-30s20 30 20 30" fill="#E8C9A0"/>
+                            <!-- Jar on shelf -->
+                            <rect x="290" y="168" width="30" height="32" rx="4" fill="#C5D4C0" stroke="#9CAF96" stroke-width="1"/>
+                            <rect x="286" y="164" width="38" height="8" rx="3" fill="#9CAF96"/>
+                            <!-- Plant -->
+                            <rect x="80" y="340" width="20" height="30" rx="3" fill="#C5D4C0"/>
+                            <path d="M90 340c-10-20 0-40 6-46" stroke="#7A9474" stroke-width="2" fill="none"/>
+                            <path d="M90 340c4-18 16-30 22-34" stroke="#7A9474" stroke-width="2" fill="none"/>
+                            <path d="M90 340c-14-14-6-36 0-42" stroke="#9CAF96" stroke-width="2" fill="none"/>
+                            <circle cx="96" cy="294" r="8" fill="#9CAF96" opacity="0.7"/>
+                            <circle cx="112" cy="306" r="6" fill="#7A9474" opacity="0.6"/>
+                            <circle cx="80" cy="298" r="7" fill="#C5D4C0" opacity="0.8"/>
+                            <!-- Books -->
+                            <rect x="310" y="328" width="14" height="44" rx="2" fill="#A3B5C4"/>
+                            <rect x="328" y="334" width="12" height="38" rx="2" fill="#D4A574"/>
+                            <rect x="344" y="330" width="10" height="42" rx="2" fill="#C5D4C0"/>
+                            <!-- Flowers in small vase -->
+                            <rect x="200" y="340" width="16" height="28" rx="6" fill="#E0D0BD" stroke="#C9A87C" stroke-width="1"/>
+                            <path d="M208 340c0-14-8-22-8-22" stroke="#7A9474" stroke-width="1.5" fill="none"/>
+                            <path d="M208 340c0-16 6-24 6-24" stroke="#7A9474" stroke-width="1.5" fill="none"/>
+                            <path d="M208 340c-4-12 0-20 0-20" stroke="#9CAF96" stroke-width="1.5" fill="none"/>
+                            <circle cx="200" cy="316" r="5" fill="#D4A574" opacity="0.7"/>
+                            <circle cx="214" cy="314" r="4" fill="#C9A87C" opacity="0.6"/>
+                            <circle cx="208" cy="318" r="4" fill="#E8C9A0" opacity="0.8"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="hero-float-card card-1">
+                    <div class="float-icon coffee-bg">&#9749;</div>
+                    <div>
+                        <div class="float-label">Kawa speciality</div>
+                        <div class="float-value">&#346;wie&#380;o palona</div>
+                    </div>
+                </div>
+                <div class="hero-float-card card-2">
+                    <div class="float-icon cake-bg">&#127856;</div>
+                    <div>
+                        <div class="float-label">Codziennie &#347;wie&#380;e</div>
+                        <div class="float-value">Domowe ciasta</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== O NAS ===== -->
+<section class="about" id="onas">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-visual fade-up">
+                <div class="about-img-main">
+                    <div class="about-placeholder">
+                        <svg viewBox="0 0 400 500" fill="none" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;">
+                            <rect width="400" height="500" fill="#F0EBE1"/>
+                            <!-- Kredens / byfyj -->
+                            <rect x="60" y="80" width="280" height="360" rx="8" fill="#C9A87C" stroke="#A67C52" stroke-width="3"/>
+                            <rect x="70" y="90" width="125" height="170" rx="4" fill="#E8DFD0"/>
+                            <rect x="205" y="90" width="125" height="170" rx="4" fill="#E8DFD0"/>
+                            <rect x="70" y="270" width="260" height="80" rx="4" fill="#E8DFD0"/>
+                            <rect x="70" y="360" width="260" height="70" rx="4" fill="#D4C4AB"/>
+                            <!-- Plates on shelves -->
+                            <ellipse cx="132" cy="240" rx="30" ry="6" fill="#FFFFFF" stroke="#E0D0BD" stroke-width="1"/>
+                            <ellipse cx="132" cy="220" rx="24" ry="5" fill="#FFFFFF" stroke="#E0D0BD" stroke-width="1"/>
+                            <ellipse cx="267" cy="240" rx="30" ry="6" fill="#FFFFFF" stroke="#E0D0BD" stroke-width="1"/>
+                            <!-- Cups -->
+                            <rect x="240" y="200" width="18" height="14" rx="3" fill="#A3B5C4"/>
+                            <rect x="265" y="204" width="18" height="14" rx="3" fill="#C5D4C0"/>
+                            <rect x="290" y="200" width="18" height="14" rx="3" fill="#D4A574"/>
+                            <!-- Jars in bottom -->
+                            <rect x="90" y="285" width="28" height="50" rx="5" fill="#C5D4C0" opacity="0.8"/>
+                            <rect x="130" y="290" width="28" height="45" rx="5" fill="#D4A574" opacity="0.7"/>
+                            <rect x="170" y="282" width="28" height="53" rx="5" fill="#A3B5C4" opacity="0.7"/>
+                            <!-- Knobs -->
+                            <circle cx="165" cy="395" r="6" fill="#8B6340"/>
+                            <circle cx="235" cy="395" r="6" fill="#8B6340"/>
+                            <!-- Heart decoration -->
+                            <path d="M190 140 C190 125, 210 120, 200 140 C190 120, 210 125, 210 140 L200 158Z" fill="#D4A574" opacity="0.5"/>
+                        </svg>
+                    </div>
+                </div>
+                <div class="about-accent"></div>
+            </div>
+            <div class="about-content fade-up">
+                <div class="section-label">O nas</div>
+                <h2 class="section-title">&#346;l&#261;ska go&#347;cinno&#347;&#263;<br>w ka&#380;dej fili&#380;ance</h2>
+                <p class="section-desc">
+                    <strong>W Antryju Na Byfyju</strong> to miejsce, gdzie czas zwalnia, a ka&#380;da wizyta smakuje jak powr&#243;t do domu babci. Nazwa nawi&#261;zuje do tradycyjnego &#347;l&#261;skiego kredensu &ndash; <em>byfyju</em> &ndash; kt&#243;ry zawsze by&#322; sercem ka&#380;dej kuchni, pe&#322;nym s&#322;odko&#347;ci i skarb&#243;w.
+                </p>
+                <p class="section-desc" style="margin-top:16px;">
+                    Serwujemy kaw&#281; speciality z najlepszych palarni, domowe wypieki robione z mi&#322;o&#347;ci&#261; wed&#322;ug rodzinnych przepis&#243;w i &#347;niadania, po kt&#243;rych &#347;wiat wygl&#261;da jaśniej.
+                </p>
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="about-feature-icon af-1">&#9749;</div>
+                        <h4>Kawa speciality</h4>
+                        <p>Ziarna z najlepszych palarni, palone z pasj&#261;</p>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon af-2">&#127856;</div>
+                        <h4>Domowe ciasta</h4>
+                        <p>Pieczone codziennie wed&#322;ug rodzinnych recept</p>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon af-3">&#127748;</div>
+                        <h4>Przytulne wnętrze</h4>
+                        <p>Drewno, ciep&#322;e kolory i &#347;l&#261;ski klimat</p>
+                    </div>
+                    <div class="about-feature">
+                        <div class="about-feature-icon af-4">&#10084;&#65039;</div>
+                        <h4>Z serca</h4>
+                        <p>Ka&#380;dy detal z mi&#322;o&#347;ci&#261; do tradycji</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== MENU ===== -->
+<section class="menu" id="menu">
+    <div class="container">
+        <div class="menu-header fade-up">
+            <div class="section-label">Nasza Witryna</div>
+            <h2 class="section-title">Co znajdziesz w&nbsp;naszym byfyju?</h2>
+            <p class="section-desc">Ka&#380;da pozycja przygotowana z najwy&#380;szej jako&#347;ci sk&#322;adnik&#243;w i z mi&#322;o&#347;ci&#261; do smaku.</p>
+        </div>
+        <div class="menu-grid">
+            <div class="menu-card fade-up">
+                <div class="menu-card-img">
+                    <div class="menu-placeholder mp-1">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="56" rx="28" ry="8" fill="rgba(255,255,255,0.2)"/><path d="M20 44v12c0 8 9 14 20 14s20-6 20-14V44" fill="rgba(255,255,255,0.9)" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/><ellipse cx="40" cy="44" rx="20" ry="8" fill="#6B4226"/><ellipse cx="40" cy="43" rx="16" ry="6" fill="#8B5E3C"/><path d="M35 36c0-6 4-8 2-14M40 34c0-8 4-10 2-16M45 36c0-6 4-8 2-14" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round"/><path d="M60 48c6 0 10 3 10 7s-4 7-10 7" stroke="rgba(255,255,255,0.7)" stroke-width="2" fill="none"/></svg>
+                    </div>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Kawa Speciality</h3>
+                    <p>Espresso, flat white, pour-over, cold brew &ndash; znajdziesz u nas kaw&#281; na ka&#380;dy nastr&#243;j, z ziarnem od najlepszych polskich palarni.</p>
+                    <span class="menu-card-tag">Od 9 z&#322;</span>
+                </div>
+            </div>
+            <div class="menu-card fade-up">
+                <div class="menu-card-img">
+                    <div class="menu-placeholder mp-2">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="60" rx="30" ry="6" fill="rgba(166,124,82,0.2)"/><path d="M18 52c0 0 8-30 22-30s22 30 22 30" fill="#D4A574"/><path d="M22 52c0 0 7-24 18-24s18 24 18 24" fill="#E8C9A0"/><ellipse cx="40" cy="52" rx="24" ry="5" fill="#F0EBE1" stroke="#D4A574" stroke-width="1"/><circle cx="32" cy="44" r="2" fill="#C9A87C"/><circle cx="42" cy="40" r="2.5" fill="#C9A87C"/><circle cx="48" cy="46" r="1.5" fill="#C9A87C"/><circle cx="36" cy="36" r="1.5" fill="#D4A574"/><path d="M34 28c-2-4 0-8 4-8" stroke="#7A9474" stroke-width="1" fill="none"/><circle cx="38" cy="20" r="3" fill="#C5D4C0"/></svg>
+                    </div>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Domowe Ciasta</h3>
+                    <p>Sernik babci, szarlotka na ma&#347;le, &#347;l&#261;ski kołocz, kruszonka i sezonowe specja&#322;y &ndash; pieczone co rano, prosto z naszego pieca.</p>
+                    <span class="menu-card-tag">Od 14 z&#322;</span>
+                </div>
+            </div>
+            <div class="menu-card fade-up">
+                <div class="menu-card-img">
+                    <div class="menu-placeholder mp-3">
+                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"><ellipse cx="40" cy="54" rx="28" ry="8" fill="rgba(255,255,255,0.2)"/><ellipse cx="40" cy="46" rx="26" ry="16" fill="#F0EBE1" stroke="#D4A574" stroke-width="1.5"/><ellipse cx="32" cy="42" rx="5" ry="4" fill="#E8C9A0"/><circle cx="44" cy="40" r="4" fill="#D4A574" opacity="0.7"/><ellipse cx="38" cy="48" rx="6" ry="3" fill="#C5D4C0" opacity="0.5"/><path d="M28 36c-2 0-4-2-4-4s2-4 4-4" stroke="#7A9474" stroke-width="1.5" fill="none"/><circle cx="28" cy="26" r="3" fill="#9CAF96" opacity="0.6"/><path d="M50 38c2-2 6-2 6 2" stroke="#D4A574" stroke-width="1" fill="none"/><rect x="16" y="50" width="48" height="3" rx="1.5" fill="#D4A574" opacity="0.4"/></svg>
+                    </div>
+                </div>
+                <div class="menu-card-body">
+                    <h3>Śniadania</h3>
+                    <p>Jajka na ka&#380;dy spos&#243;b, owsianki, tosty z avocado, granola &ndash; solidne &#347;niadanie, kt&#243;re da Ci energi&#281; na ca&#322;y dzie&#324;.</p>
+                    <span class="menu-card-tag">Od 18 z&#322;</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="gallery" id="galeria">
+    <div class="container">
+        <div class="gallery-header fade-up">
+            <div class="section-label">Galeria</div>
+            <h2 class="section-title">Zajrzyj do &#347;rodka</h2>
+            <p class="section-desc">Ka&#380;dy k&#261;t naszej kawiarni opowiada histori&#281;. Zobacz, jak wygl&#261;da u nas na co dzie&#324;.</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item tall fade-up">
+                <div class="gallery-placeholder gp-1">
+                    <svg width="100" height="100" viewBox="0 0 100 100" fill="none"><rect x="20" y="20" width="60" height="70" rx="4" fill="#A67C52" opacity="0.5"/><rect x="25" y="25" width="22" height="28" rx="2" fill="#F0EBE1" opacity="0.7"/><rect x="53" y="25" width="22" height="28" rx="2" fill="#F0EBE1" opacity="0.7"/><rect x="25" y="58" width="50" height="14" rx="2" fill="#F0EBE1" opacity="0.5"/><circle cx="42" cy="82" r="3" fill="#8B6340" opacity="0.6"/><circle cx="58" cy="82" r="3" fill="#8B6340" opacity="0.6"/></svg>
+                </div>
+                <div class="gallery-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                </div>
+            </div>
+            <div class="gallery-item fade-up">
+                <div class="gallery-placeholder gp-2">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><path d="M20 44v8c0 4 4.5 7 10 7s10-3 10-7v-8" fill="#F0EBE1" opacity="0.8"/><ellipse cx="30" cy="44" rx="10" ry="4" fill="#6B4226" opacity="0.6"/><path d="M27 38c0-4 2-5 1-9M30 36c0-5 2-6 1-10M33 38c0-4 2-5 1-9" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/></svg>
+                </div>
+                <div class="gallery-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                </div>
+            </div>
+            <div class="gallery-item fade-up">
+                <div class="gallery-placeholder gp-3">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><ellipse cx="30" cy="42" rx="18" ry="5" fill="#F0EBE1" opacity="0.5"/><path d="M16 38c0 0 6-22 14-22s14 22 14 22" fill="#E8C9A0" opacity="0.7"/><circle cx="24" cy="32" r="2" fill="#C9A87C" opacity="0.5"/><circle cx="30" cy="28" r="2.5" fill="#C9A87C" opacity="0.5"/></svg>
+                </div>
+                <div class="gallery-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                </div>
+            </div>
+            <div class="gallery-item fade-up">
+                <div class="gallery-placeholder gp-4">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><rect x="10" y="20" width="40" height="28" rx="4" fill="#F0EBE1" opacity="0.5"/><rect x="14" y="24" width="14" height="10" rx="2" fill="#C5D4C0" opacity="0.6"/><rect x="32" y="24" width="14" height="10" rx="2" fill="#D4A574" opacity="0.5"/><circle cx="30" cy="44" r="2" fill="#8B6340" opacity="0.4"/></svg>
+                </div>
+                <div class="gallery-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                </div>
+            </div>
+            <div class="gallery-item fade-up">
+                <div class="gallery-placeholder gp-5">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><rect x="22" y="18" width="16" height="30" rx="6" fill="#E0D0BD" opacity="0.7" stroke="#C9A87C" stroke-width="1"/><path d="M30 18c-6-10 0-14 4-14" stroke="#7A9474" stroke-width="1.5" fill="none"/><path d="M30 18c4-8 10-10 12-8" stroke="#9CAF96" stroke-width="1.5" fill="none"/><circle cx="34" cy="4" r="4" fill="#C5D4C0" opacity="0.6"/><circle cx="42" cy="10" r="3" fill="#9CAF96" opacity="0.5"/></svg>
+                </div>
+                <div class="gallery-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                </div>
+            </div>
+            <div class="gallery-item fade-up">
+                <div class="gallery-placeholder gp-6">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="18" fill="#F0EBE1" opacity="0.4" stroke="#9CAF96" stroke-width="1"/><path d="M24 36c0-3 3-5 6-5s6 2 6 5" fill="#D4A574" opacity="0.5"/><circle cx="26" cy="28" r="2" fill="#6B4226" opacity="0.4"/><circle cx="34" cy="28" r="2" fill="#6B4226" opacity="0.4"/></svg>
+                </div>
+                <div class="gallery-overlay">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6M8 11h6"/></svg>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ===== CTA BANNER ===== -->
+<section class="cta-banner">
+    <div class="container fade-up">
+        <h2>Mamy dla Ciebie miejsce</h2>
+        <p>Wpadnij na kaw&#281; i domowe ciasto. Czekamy z ciep&#322;ym u&#347;miechem i &#347;wie&#380;&#261; szarlotk&#261; prosto z pieca!</p>
+        <a href="#kontakt" class="btn btn-white">
+            Znajdź nas na mapie
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </a>
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer" id="kontakt">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>W Antryju Na Byfyju</h3>
+                <p>Przytulna kawiarnia w sercu Tych&#243;w, gdzie &#347;l&#261;ska go&#347;cinno&#347;&#263; spotyka si&#281; z nowoczesn&#261; kaw&#261; speciality i domowymi wypiekami.</p>
+                <div class="footer-socials">
+                    <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h4>Nawigacja</h4>
+                <ul>
+                    <li><a href="#hero">Strona g&#322;&#243;wna</a></li>
+                    <li><a href="#onas">O nas</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Godziny otwarcia</h4>
+                <ul class="footer-hours">
+                    <li><span class="day">Pon &ndash; Pt</span><span class="time">8:00 &ndash; 20:00</span></li>
+                    <li><span class="day">Sobota</span><span class="time">9:00 &ndash; 21:00</span></li>
+                    <li><span class="day">Niedziela</span><span class="time">9:00 &ndash; 18:00</span></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Kontakt</h4>
+                <div class="footer-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    <span>ul. Przykładowa 12<br>43-100 Tychy</span>
+                </div>
+                <div class="footer-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                    <span>+48 123 456 789</span>
+                </div>
+                <div class="footer-contact-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    <span>kontakt@wantryjunabyfyju.pl</span>
+                </div>
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d40975.64!2d18.95!3d50.13!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4716cf7bb048560b%3A0x5a160e4fed297f3!2sTychy!5e0!3m2!1spl!2spl!4v1680000000000!5m2!1spl!2spl" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 W Antryju Na Byfyju. Wszelkie prawa zastrze&#380;one.
+        </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
